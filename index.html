@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>MyBusiness</h1>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>We Help Your Business Grow</h2>
+    <p>Professional solutions to take your business to the next level. Let’s build your success together!</p>
+    <button class="btn" onclick="scrollToSection('services')">Get Started</button>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2 style="text-align:center; margin-bottom:40px;">Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>We create responsive, user-friendly websites to grow your online presence.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1508385082359-f38ae991e8f2?auto=format&fit=crop&w=800&q=80" alt="Digital Marketing">
+        <h3>Digital Marketing</h3>
+        <p>Boost your reach and sales with our smart digital marketing strategies.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Consulting">
+        <h3>Consulting</h3>
+        <p>We provide expert advice tailored to your business needs and goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80" alt="">
+  <div>
+    <h2>About Us</h2>
+    <p>We’re a passionate team of professionals helping businesses achieve their goals. With years of experience and innovative solutions, we are your trusted growth partner.</p>
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2 style="text-align:center; margin-bottom:40px;">Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyBusiness | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
